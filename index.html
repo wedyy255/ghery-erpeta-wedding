@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wedding of Ghery & Erpeta Merista</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:#fffaf5;color:#4d3b2f}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
+background:linear-gradient(rgba(255,250,245,.75),rgba(255,250,245,.75)),url('images/couple.jpg') center/cover}
+.card{max-width:900px;margin:20px auto;padding:25px;background:white;border-radius:16px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.btn{display:inline-block;padding:12px 22px;background:#c9a86a;color:#fff;text-decoration:none;border-radius:999px}
+h1,h2,h3{color:#8a6a35}
+.gallery img{width:30%;min-width:200px;border-radius:12px;margin:8px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div>
+<h3>THE WEDDING OF</h3>
+<h1>Ghery & Erpeta Merista</h1>
+<p>Kepada Yth.</p>
+<h2 id="guest">Tamu Undangan</h2>
+</div>
+</section>
+
+<div class="card">
+<h2>Assalamu'alaikum Wr. Wb.</h2>
+<p>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara pernikahan kami.</p>
+</div>
+
+<div class="card">
+<h2>Mempelai Pria</h2>
+<p><strong>Ghery</strong><br>Anak Ketiga dari Bapak Iswandi & Ibu Suryani</p>
+
+<h2>Mempelai Wanita</h2>
+<p><strong>Erpeta Merista</strong><br>Anak Pertama dari Bapak Erwansyah & Ibu Dewi Indrawati</p>
+</div>
+
+<div class="card">
+<h2>Akad Nikah</h2>
+<p>Kamis, 10 September 2026<br>09.00 WIB s.d. selesai</p>
+<a class="btn" href="https://maps.app.goo.gl/G88xxLti9wYNkr2W8?g_st=ac">Lokasi Akad</a>
+
+<h2>Resepsi</h2>
+<p>Minggu, 20 September 2026<br>14.00 WIB s.d. selesai<br>Jl. Raya Sijuk RT 020 RW 006 Gg. 19</p>
+<a class="btn" href="https://maps.app.goo.gl/DXChxdqYKcT8vZvYA?g_st=ac">Lokasi Resepsi</a>
+</div>
+
+<div class="card">
+<h2>Hitung Mundur</h2>
+<div id="countdown"></div>
+</div>
+
+<div class="card gallery">
+<h2>Galeri</h2>
+<p>Simpan foto yang Anda kirim sebagai:</p>
+<p>images/couple.jpg, images/ghery.jpg, images/erpeta.jpg</p>
+<img src="images/couple.jpg">
+<img src="images/ghery.jpg">
+<img src="images/erpeta.jpg">
+</div>
+
+<div class="card">
+<h2>RSVP</h2>
+<a class="btn" href="https://wa.me/6287749474413">Konfirmasi Kehadiran</a>
+</div>
+
+<div class="card">
+<h2>Amplop Digital</h2>
+<p>BCA</p>
+<p><strong>8895456604</strong></p>
+<p>a.n. Ghery</p>
+</div>
+
+<script>
+const p=new URLSearchParams(window.location.search);
+const g=p.get('to');
+if(g) document.getElementById('guest').innerText=decodeURIComponent(g);
+
+const target=new Date("September 20, 2026 14:00:00").getTime();
+setInterval(()=>{
+ let now=new Date().getTime();
+ let d=target-now;
+ let days=Math.floor(d/(1000*60*60*24));
+ let hrs=Math.floor((d%(1000*60*60*24))/(1000*60*60));
+ let mins=Math.floor((d%(1000*60*60))/(1000*60));
+ document.getElementById('countdown').innerHTML=days+" Hari "+hrs+" Jam "+mins+" Menit";
+},1000);
+</script>
+</body>
+</html>
